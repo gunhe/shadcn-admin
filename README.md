@@ -61,6 +61,13 @@ pnpm run build
 # 产物在 build/ 目录
 ```
 
+## 项目技能索引
+
+| 技能 | 适用 |
+|---|---|
+| [`模块新建`](./skills/SKILL.md) | 新增页面固定流程：工程结构、流程 |
+
+
 ## 许可证
 
 基于 [MIT License](https://choosealicense.com/licenses/mit/) 授权
