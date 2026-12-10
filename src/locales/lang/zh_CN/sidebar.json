@@ -3,6 +3,7 @@
   "dashboard": "仪表盘",
   "tasks": "任务",
   "apps": "应用",
+  "apiDemo": "API 演示",
   "chats": "聊天",
   "users": "用户",
   "securedByClerk": "由 Clerk 保护",

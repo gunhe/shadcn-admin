@@ -10,6 +10,7 @@ import {
   Bell,
   Package,
   Palette,
+  Send,
   ServerOff,
   Settings,
   Wrench,
@@ -69,6 +70,11 @@ export function useSidebarData(): SidebarData {
             title: t('apps'),
             url: '/apps',
             icon: Package,
+          },
+          {
+            title: t('apiDemo'),
+            url: '/api-demo',
+            icon: Send,
           },
           {
             title: t('chats'),
